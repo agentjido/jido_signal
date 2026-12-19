@@ -1,7 +1,7 @@
 defmodule Jido.Signal.MixProject do
   use Mix.Project
 
-  @version "2.3.2"
+  @version "2.3.3"
   @source_url "https://github.com/agentjido/jido_signal"
   @description "Agent Communication Envelope and Utilities. Maintained for one year after Jido 3.0.0 is released. For Jido v3, use the jido package."
 
