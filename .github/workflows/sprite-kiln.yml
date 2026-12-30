@@ -42,9 +42,7 @@ jobs:
       fail-fast: false
       matrix:
         role: ["test-29-120","test-27-118","test-28-119","test-28-118","dialyzer","quality"]
-    runs-on:
-      group: kiln-076504c339ff-actions
-      labels: "kiln-076504c339ff-${{ github.run_id }}-${{ github.run_attempt }}-${{ matrix.role }}"
+    runs-on: "kiln-076504c339ff-${{ github.run_id }}-${{ github.run_attempt }}-${{ matrix.role }}"
     timeout-minutes: 16
     steps:
       - name: Run approved check
