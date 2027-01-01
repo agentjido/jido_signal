@@ -624,7 +624,7 @@ This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENS
 ## Related Projects
 
 - **[Jido](https://github.com/agentjido/jido)** - The main Jido agent framework
-- **[Jido Workbench](https://github.com/agentjido/jido_workbench)** - Development tools and utilities
+- **[Jido Workbench](https://github.com/agentjido/jido_run)** - Development tools and utilities
 
 ## Links
 
